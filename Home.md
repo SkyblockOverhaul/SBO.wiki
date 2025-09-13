@@ -11,11 +11,11 @@ From your old **1.8.9 instance**, copy the following:
 - **Folder:** `.minecraft/config/sbo/`  
   Copy all **5 files**, but **do not copy the backup files**.  
   These include:
-  - `TrackerMayor.json`
-  - `TrackerSession.json`
-  - `TrackerTotal.json`
-  - `pastEvents.json`
-  - `achievements.json`
+  - `dianaTrackerMayor.json`
+  - `dianaTrackerSession.json`
+  - `dianaTrackerTotal.json`
+  - `pastDianaEvents.json`
+  - `sbo_achievements.json`
 
 - **File:** `.minecraft/config/chattriggers/modules/sbo/sboData.json`
 
